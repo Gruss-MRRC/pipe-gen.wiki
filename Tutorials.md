@@ -1,3 +1,3 @@
-Bash Tutorial
-AFNI Tutorial
-FSL Tutorial
+* Bash Tutorial
+* AFNI Tutorial
+* FSL Tutorial
